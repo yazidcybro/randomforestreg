@@ -1,0 +1,171 @@
+2025-12-10 22:23:52,401 - __main__ - INFO - Loading ML models...
+2025-12-10 22:23:52,973 - __main__ - INFO - ✓ Loaded work_mem: pg_tuning_work_mem_20251210_093618.pkl (R²=0.9970)
+2025-12-10 22:23:52,986 - __main__ - INFO - ✓ Loaded shared_buffers: pg_tuning_shared_buffers_20251210_093618.pkl (R²=1.0000)
+2025-12-10 22:23:52,999 - __main__ - INFO - ✓ Loaded maintenance_work_mem: pg_tuning_maintenance_work_mem_20251210_093618.pkl (R²=0.9281)
+2025-12-10 22:23:53,012 - __main__ - INFO - ✓ Loaded hash_mem_multiplier: pg_tuning_hash_mem_multiplier_20251210_093618.pkl (R²=1.0000)
+2025-12-10 22:23:53,027 - __main__ - INFO - ✓ Loaded max_parallel_workers_per_gather: pg_tuning_max_parallel_workers_per_gather_20251210_093618.pkl (R²=0.9807)
+2025-12-10 22:23:53,043 - __main__ - INFO - ✓ Loaded max_parallel_workers: pg_tuning_max_parallel_workers_20251210_093618.pkl (R²=1.0000)
+2025-12-10 22:23:53,058 - __main__ - INFO - ✓ Loaded effective_io_concurrency: pg_tuning_effective_io_concurrency_20251210_093618.pkl (R²=1.0000)
+2025-12-10 22:23:53,073 - __main__ - INFO - ✓ Loaded backend_flush_after: pg_tuning_backend_flush_after_20251210_093618.pkl (R²=1.0000)
+2025-12-10 22:23:53,087 - __main__ - INFO - ✓ Loaded autovacuum_naptime: pg_tuning_autovacuum_naptime_20251210_093618.pkl (R²=0.9966)
+2025-12-10 22:23:53,101 - __main__ - INFO - ✓ Loaded autovacuum_work_mem: pg_tuning_autovacuum_work_mem_20251210_093618.pkl (R²=0.9486)
+2025-12-10 22:23:53,101 - __main__ - INFO - Loaded 10/10 models
+2025-12-10 22:23:53,101 - __main__ - INFO - ================================================================================
+2025-12-10 22:23:53,101 - __main__ - INFO - PostgreSQL Auto-Tuner - 2025-12-10 22:23:53
+2025-12-10 22:23:53,101 - __main__ - INFO - ================================================================================
+2025-12-10 22:23:53,121 - __main__ - ERROR - Failed to get metrics: Execution failed on sql '
+                SELECT * FROM live_monitor.ml_training_data 
+                ORDER BY create_time DESC 
+                LIMIT 1
+            ': relation "live_monitor.ml_training_data" does not exist
+LINE 2:                 SELECT * FROM live_monitor.ml_training_data 
+                                      ^
+
+2025-12-10 22:23:53,121 - __main__ - ERROR - Cannot proceed without metrics
+2025-12-10 22:23:53,121 - __main__ - ERROR - Failed to generate recommendations
+2025-12-10 22:26:45,662 - __main__ - INFO - Loading ML models...
+2025-12-10 22:26:46,053 - __main__ - INFO - ✓ Loaded work_mem: pg_tuning_work_mem_20251210_093618.pkl (R²=0.9970)
+2025-12-10 22:26:46,067 - __main__ - INFO - ✓ Loaded shared_buffers: pg_tuning_shared_buffers_20251210_093618.pkl (R²=1.0000)
+2025-12-10 22:26:46,080 - __main__ - INFO - ✓ Loaded maintenance_work_mem: pg_tuning_maintenance_work_mem_20251210_093618.pkl (R²=0.9281)
+2025-12-10 22:26:46,093 - __main__ - INFO - ✓ Loaded hash_mem_multiplier: pg_tuning_hash_mem_multiplier_20251210_093618.pkl (R²=1.0000)
+2025-12-10 22:26:46,107 - __main__ - INFO - ✓ Loaded max_parallel_workers_per_gather: pg_tuning_max_parallel_workers_per_gather_20251210_093618.pkl (R²=0.9807)
+2025-12-10 22:26:46,121 - __main__ - INFO - ✓ Loaded max_parallel_workers: pg_tuning_max_parallel_workers_20251210_093618.pkl (R²=1.0000)
+2025-12-10 22:26:46,136 - __main__ - INFO - ✓ Loaded effective_io_concurrency: pg_tuning_effective_io_concurrency_20251210_093618.pkl (R²=1.0000)
+2025-12-10 22:26:46,150 - __main__ - INFO - ✓ Loaded backend_flush_after: pg_tuning_backend_flush_after_20251210_093618.pkl (R²=1.0000)
+2025-12-10 22:26:46,166 - __main__ - INFO - ✓ Loaded autovacuum_naptime: pg_tuning_autovacuum_naptime_20251210_093618.pkl (R²=0.9966)
+2025-12-10 22:26:46,181 - __main__ - INFO - ✓ Loaded autovacuum_work_mem: pg_tuning_autovacuum_work_mem_20251210_093618.pkl (R²=0.9486)
+2025-12-10 22:26:46,182 - __main__ - INFO - Loaded 10/10 models
+2025-12-10 22:26:46,182 - __main__ - INFO - ================================================================================
+2025-12-10 22:26:46,182 - __main__ - INFO - PostgreSQL Auto-Tuner - 2025-12-10 22:26:46
+2025-12-10 22:26:46,182 - __main__ - INFO - ================================================================================
+2025-12-10 22:26:46,211 - __main__ - INFO - ✓ Retrieved metrics from 2025-12-10 12:00:00.006700
+2025-12-10 22:26:46,437 - __main__ - WARNING - Could not parse '1min' for autovacuum_naptime
+2025-12-10 22:26:46,486 - __main__ - INFO - ✓ Saved recommendations to database
+2025-12-10 22:26:46,486 - __main__ - INFO - 
+Mode: RECOMMEND ONLY (no changes applied)
+2025-12-10 22:26:46,486 - __main__ - INFO - To apply changes, run with: --mode auto
+2025-12-12 14:11:25,656 - __main__ - INFO - Loading ML models...
+2025-12-12 14:11:26,165 - __main__ - INFO - ✓ Loaded work_mem: pg_tuning_work_mem_20251210_093618.pkl (R²=0.9970)
+2025-12-12 14:11:26,178 - __main__ - INFO - ✓ Loaded shared_buffers: pg_tuning_shared_buffers_20251210_093618.pkl (R²=1.0000)
+2025-12-12 14:11:26,192 - __main__ - INFO - ✓ Loaded maintenance_work_mem: pg_tuning_maintenance_work_mem_20251210_093618.pkl (R²=0.9281)
+2025-12-12 14:11:26,206 - __main__ - INFO - ✓ Loaded hash_mem_multiplier: pg_tuning_hash_mem_multiplier_20251210_093618.pkl (R²=1.0000)
+2025-12-12 14:11:26,221 - __main__ - INFO - ✓ Loaded max_parallel_workers_per_gather: pg_tuning_max_parallel_workers_per_gather_20251210_093618.pkl (R²=0.9807)
+2025-12-12 14:11:26,235 - __main__ - INFO - ✓ Loaded max_parallel_workers: pg_tuning_max_parallel_workers_20251210_093618.pkl (R²=1.0000)
+2025-12-12 14:11:26,250 - __main__ - INFO - ✓ Loaded effective_io_concurrency: pg_tuning_effective_io_concurrency_20251210_093618.pkl (R²=1.0000)
+2025-12-12 14:11:26,264 - __main__ - INFO - ✓ Loaded backend_flush_after: pg_tuning_backend_flush_after_20251210_093618.pkl (R²=1.0000)
+2025-12-12 14:11:26,279 - __main__ - INFO - ✓ Loaded autovacuum_naptime: pg_tuning_autovacuum_naptime_20251210_093618.pkl (R²=0.9966)
+2025-12-12 14:11:26,293 - __main__ - INFO - ✓ Loaded autovacuum_work_mem: pg_tuning_autovacuum_work_mem_20251210_093618.pkl (R²=0.9486)
+2025-12-12 14:11:26,293 - __main__ - INFO - Loaded 10/10 models
+2025-12-12 14:11:26,293 - __main__ - INFO - ================================================================================
+2025-12-12 14:11:26,293 - __main__ - INFO - PostgreSQL Auto-Tuner - 2025-12-12 14:11:26
+2025-12-12 14:11:26,293 - __main__ - INFO - ================================================================================
+2025-12-12 14:11:26,308 - __main__ - ERROR - Failed to get metrics: Execution failed on sql '
+                SELECT * FROM live_monitor.ml_training_data 
+                ORDER BY create_time DESC 
+                LIMIT 1
+            ': relation "live_monitor.ml_training_data" does not exist
+LINE 2:                 SELECT * FROM live_monitor.ml_training_data 
+                                      ^
+
+2025-12-12 14:11:26,308 - __main__ - ERROR - Cannot proceed without metrics
+2025-12-12 14:11:26,308 - __main__ - ERROR - Failed to generate recommendations
+2025-12-12 14:12:38,131 - __main__ - INFO - Loading ML models...
+2025-12-12 14:12:38,522 - __main__ - INFO - ✓ Loaded work_mem: pg_tuning_work_mem_20251210_093618.pkl (R²=0.9970)
+2025-12-12 14:12:38,535 - __main__ - INFO - ✓ Loaded shared_buffers: pg_tuning_shared_buffers_20251210_093618.pkl (R²=1.0000)
+2025-12-12 14:12:38,548 - __main__ - INFO - ✓ Loaded maintenance_work_mem: pg_tuning_maintenance_work_mem_20251210_093618.pkl (R²=0.9281)
+2025-12-12 14:12:38,562 - __main__ - INFO - ✓ Loaded hash_mem_multiplier: pg_tuning_hash_mem_multiplier_20251210_093618.pkl (R²=1.0000)
+2025-12-12 14:12:38,577 - __main__ - INFO - ✓ Loaded max_parallel_workers_per_gather: pg_tuning_max_parallel_workers_per_gather_20251210_093618.pkl (R²=0.9807)
+2025-12-12 14:12:38,590 - __main__ - INFO - ✓ Loaded max_parallel_workers: pg_tuning_max_parallel_workers_20251210_093618.pkl (R²=1.0000)
+2025-12-12 14:12:38,604 - __main__ - INFO - ✓ Loaded effective_io_concurrency: pg_tuning_effective_io_concurrency_20251210_093618.pkl (R²=1.0000)
+2025-12-12 14:12:38,618 - __main__ - INFO - ✓ Loaded backend_flush_after: pg_tuning_backend_flush_after_20251210_093618.pkl (R²=1.0000)
+2025-12-12 14:12:38,631 - __main__ - INFO - ✓ Loaded autovacuum_naptime: pg_tuning_autovacuum_naptime_20251210_093618.pkl (R²=0.9966)
+2025-12-12 14:12:38,645 - __main__ - INFO - ✓ Loaded autovacuum_work_mem: pg_tuning_autovacuum_work_mem_20251210_093618.pkl (R²=0.9486)
+2025-12-12 14:12:38,645 - __main__ - INFO - Loaded 10/10 models
+2025-12-12 14:12:38,645 - __main__ - INFO - ================================================================================
+2025-12-12 14:12:38,645 - __main__ - INFO - PostgreSQL Auto-Tuner - 2025-12-12 14:12:38
+2025-12-12 14:12:38,645 - __main__ - INFO - ================================================================================
+2025-12-12 14:12:38,665 - __main__ - INFO - ✓ Retrieved metrics from 2025-12-12 08:00:00.009552
+2025-12-12 14:12:38,939 - __main__ - INFO - ✓ Saved recommendations to database
+2025-12-12 14:12:38,939 - __main__ - INFO - 
+Mode: RECOMMEND ONLY (no changes applied)
+2025-12-12 14:12:38,939 - __main__ - INFO - To apply changes, run with: --mode auto
+2025-12-12 14:22:10,307 - __main__ - INFO - Loading ML models...
+2025-12-12 14:22:10,691 - __main__ - INFO - ✓ Loaded work_mem: pg_tuning_work_mem_20251210_093618.pkl (R²=0.9970)
+2025-12-12 14:22:10,704 - __main__ - INFO - ✓ Loaded shared_buffers: pg_tuning_shared_buffers_20251210_093618.pkl (R²=1.0000)
+2025-12-12 14:22:10,718 - __main__ - INFO - ✓ Loaded maintenance_work_mem: pg_tuning_maintenance_work_mem_20251210_093618.pkl (R²=0.9281)
+2025-12-12 14:22:10,732 - __main__ - INFO - ✓ Loaded hash_mem_multiplier: pg_tuning_hash_mem_multiplier_20251210_093618.pkl (R²=1.0000)
+2025-12-12 14:22:10,746 - __main__ - INFO - ✓ Loaded max_parallel_workers_per_gather: pg_tuning_max_parallel_workers_per_gather_20251210_093618.pkl (R²=0.9807)
+2025-12-12 14:22:10,760 - __main__ - INFO - ✓ Loaded max_parallel_workers: pg_tuning_max_parallel_workers_20251210_093618.pkl (R²=1.0000)
+2025-12-12 14:22:10,775 - __main__ - INFO - ✓ Loaded effective_io_concurrency: pg_tuning_effective_io_concurrency_20251210_093618.pkl (R²=1.0000)
+2025-12-12 14:22:10,789 - __main__ - INFO - ✓ Loaded backend_flush_after: pg_tuning_backend_flush_after_20251210_093618.pkl (R²=1.0000)
+2025-12-12 14:22:10,802 - __main__ - INFO - ✓ Loaded autovacuum_naptime: pg_tuning_autovacuum_naptime_20251210_093618.pkl (R²=0.9966)
+2025-12-12 14:22:10,817 - __main__ - INFO - ✓ Loaded autovacuum_work_mem: pg_tuning_autovacuum_work_mem_20251210_093618.pkl (R²=0.9486)
+2025-12-12 14:22:10,817 - __main__ - INFO - Loaded 10/10 models
+2025-12-12 14:22:10,817 - __main__ - INFO - ================================================================================
+2025-12-12 14:22:10,817 - __main__ - INFO - PostgreSQL Auto-Tuner - 2025-12-12 14:22:10
+2025-12-12 14:22:10,817 - __main__ - INFO - ================================================================================
+2025-12-12 14:22:10,838 - __main__ - INFO - ✓ Retrieved metrics from 2025-12-12 08:00:00.009552
+2025-12-12 14:22:11,098 - __main__ - INFO - ✓ Saved recommendations to database
+2025-12-12 14:22:11,099 - __main__ - INFO - 
+Mode: RECOMMEND ONLY (no changes applied)
+2025-12-12 14:22:11,099 - __main__ - INFO - To apply changes, run with: --mode auto
+2025-12-12 14:26:46,060 - __main__ - INFO - Loading ML models...
+2025-12-12 14:26:46,443 - __main__ - INFO - ✓ Loaded work_mem: pg_tuning_work_mem_20251210_093618.pkl (R²=0.9970)
+2025-12-12 14:26:46,456 - __main__ - INFO - ✓ Loaded shared_buffers: pg_tuning_shared_buffers_20251210_093618.pkl (R²=1.0000)
+2025-12-12 14:26:46,470 - __main__ - INFO - ✓ Loaded maintenance_work_mem: pg_tuning_maintenance_work_mem_20251210_093618.pkl (R²=0.9281)
+2025-12-12 14:26:46,483 - __main__ - INFO - ✓ Loaded hash_mem_multiplier: pg_tuning_hash_mem_multiplier_20251210_093618.pkl (R²=1.0000)
+2025-12-12 14:26:46,498 - __main__ - INFO - ✓ Loaded max_parallel_workers_per_gather: pg_tuning_max_parallel_workers_per_gather_20251210_093618.pkl (R²=0.9807)
+2025-12-12 14:26:46,511 - __main__ - INFO - ✓ Loaded max_parallel_workers: pg_tuning_max_parallel_workers_20251210_093618.pkl (R²=1.0000)
+2025-12-12 14:26:46,526 - __main__ - INFO - ✓ Loaded effective_io_concurrency: pg_tuning_effective_io_concurrency_20251210_093618.pkl (R²=1.0000)
+2025-12-12 14:26:46,539 - __main__ - INFO - ✓ Loaded backend_flush_after: pg_tuning_backend_flush_after_20251210_093618.pkl (R²=1.0000)
+2025-12-12 14:26:46,553 - __main__ - INFO - ✓ Loaded autovacuum_naptime: pg_tuning_autovacuum_naptime_20251210_093618.pkl (R²=0.9966)
+2025-12-12 14:26:46,567 - __main__ - INFO - ✓ Loaded autovacuum_work_mem: pg_tuning_autovacuum_work_mem_20251210_093618.pkl (R²=0.9486)
+2025-12-12 14:26:46,567 - __main__ - INFO - Loaded 10/10 models
+2025-12-12 14:26:46,567 - __main__ - INFO - ================================================================================
+2025-12-12 14:26:46,567 - __main__ - INFO - PostgreSQL Auto-Tuner - 2025-12-12 14:26:46
+2025-12-12 14:26:46,567 - __main__ - INFO - ================================================================================
+2025-12-12 14:26:46,588 - __main__ - INFO - ✓ Retrieved metrics from 2025-12-12 08:00:00.009552
+2025-12-12 14:26:46,852 - __main__ - INFO - ✓ Saved recommendations to database
+2025-12-12 14:26:46,853 - __main__ - INFO - 
+Mode: RECOMMEND ONLY (no changes applied)
+2025-12-12 14:26:46,853 - __main__ - INFO - To apply changes, run with: --mode auto
+2025-12-12 15:28:50,534 - __main__ - INFO - Loading ML models...
+2025-12-12 15:28:50,932 - __main__ - INFO - ✓ Loaded work_mem: pg_tuning_work_mem_20251210_093618.pkl (R²=0.9970)
+2025-12-12 15:28:50,945 - __main__ - INFO - ✓ Loaded shared_buffers: pg_tuning_shared_buffers_20251210_093618.pkl (R²=1.0000)
+2025-12-12 15:28:50,959 - __main__ - INFO - ✓ Loaded maintenance_work_mem: pg_tuning_maintenance_work_mem_20251210_093618.pkl (R²=0.9281)
+2025-12-12 15:28:50,973 - __main__ - INFO - ✓ Loaded hash_mem_multiplier: pg_tuning_hash_mem_multiplier_20251210_093618.pkl (R²=1.0000)
+2025-12-12 15:28:50,986 - __main__ - INFO - ✓ Loaded max_parallel_workers_per_gather: pg_tuning_max_parallel_workers_per_gather_20251210_093618.pkl (R²=0.9807)
+2025-12-12 15:28:50,999 - __main__ - INFO - ✓ Loaded max_parallel_workers: pg_tuning_max_parallel_workers_20251210_093618.pkl (R²=1.0000)
+2025-12-12 15:28:51,013 - __main__ - INFO - ✓ Loaded effective_io_concurrency: pg_tuning_effective_io_concurrency_20251210_093618.pkl (R²=1.0000)
+2025-12-12 15:28:51,027 - __main__ - INFO - ✓ Loaded backend_flush_after: pg_tuning_backend_flush_after_20251210_093618.pkl (R²=1.0000)
+2025-12-12 15:28:51,040 - __main__ - INFO - ✓ Loaded autovacuum_naptime: pg_tuning_autovacuum_naptime_20251210_093618.pkl (R²=0.9966)
+2025-12-12 15:28:51,054 - __main__ - INFO - ✓ Loaded autovacuum_work_mem: pg_tuning_autovacuum_work_mem_20251210_093618.pkl (R²=0.9486)
+2025-12-12 15:28:51,054 - __main__ - INFO - Loaded 10/10 models
+2025-12-12 15:28:51,055 - __main__ - INFO - ================================================================================
+2025-12-12 15:28:51,055 - __main__ - INFO - PostgreSQL Auto-Tuner - 2025-12-12 15:28:51
+2025-12-12 15:28:51,055 - __main__ - INFO - ================================================================================
+2025-12-12 15:28:51,073 - __main__ - INFO - ✓ Retrieved metrics from 2025-12-12 09:00:00.008782
+2025-12-12 15:28:51,344 - __main__ - INFO - ✓ Saved recommendations to database
+2025-12-12 15:28:51,344 - __main__ - INFO - 
+Mode: RECOMMEND ONLY (no changes applied)
+2025-12-12 15:28:51,344 - __main__ - INFO - To apply changes, run with: --mode auto
+2025-12-16 16:50:33,827 - __main__ - INFO - Loading ML models...
+2025-12-16 16:50:34,293 - __main__ - INFO - ✓ Loaded work_mem: pg_tuning_work_mem_20251216_150711.pkl (R²=0.9881)
+2025-12-16 16:50:34,306 - __main__ - INFO - ✓ Loaded shared_buffers: pg_tuning_shared_buffers_20251216_150711.pkl (R²=1.0000)
+2025-12-16 16:50:34,320 - __main__ - INFO - ✓ Loaded maintenance_work_mem: pg_tuning_maintenance_work_mem_20251216_150711.pkl (R²=0.9281)
+2025-12-16 16:50:34,334 - __main__ - INFO - ✓ Loaded hash_mem_multiplier: pg_tuning_hash_mem_multiplier_20251216_150711.pkl (R²=1.0000)
+2025-12-16 16:50:34,348 - __main__ - INFO - ✓ Loaded max_parallel_workers_per_gather: pg_tuning_max_parallel_workers_per_gather_20251216_150711.pkl (R²=0.9807)
+2025-12-16 16:50:34,362 - __main__ - INFO - ✓ Loaded max_parallel_workers: pg_tuning_max_parallel_workers_20251216_150711.pkl (R²=1.0000)
+2025-12-16 16:50:34,376 - __main__ - INFO - ✓ Loaded effective_io_concurrency: pg_tuning_effective_io_concurrency_20251216_150711.pkl (R²=1.0000)
+2025-12-16 16:50:34,390 - __main__ - INFO - ✓ Loaded backend_flush_after: pg_tuning_backend_flush_after_20251216_150711.pkl (R²=1.0000)
+2025-12-16 16:50:34,404 - __main__ - INFO - ✓ Loaded autovacuum_naptime: pg_tuning_autovacuum_naptime_20251216_150711.pkl (R²=0.9966)
+2025-12-16 16:50:34,418 - __main__ - INFO - ✓ Loaded autovacuum_work_mem: pg_tuning_autovacuum_work_mem_20251216_150711.pkl (R²=0.9486)
+2025-12-16 16:50:34,418 - __main__ - INFO - Loaded 10/10 models
+2025-12-16 16:50:34,418 - __main__ - INFO - ================================================================================
+2025-12-16 16:50:34,418 - __main__ - INFO - PostgreSQL Auto-Tuner - 2025-12-16 16:50:34
+2025-12-16 16:50:34,418 - __main__ - INFO - ================================================================================
+2025-12-16 16:50:34,441 - __main__ - INFO - ✓ Retrieved metrics from 2025-12-16 11:00:00.007690
+2025-12-16 16:50:34,710 - __main__ - INFO - ✓ Saved recommendations to database
+2025-12-16 16:50:34,711 - __main__ - INFO - 
+Mode: RECOMMEND ONLY (no changes applied)
+2025-12-16 16:50:34,711 - __main__ - INFO - To apply changes, run with: --mode auto
